@@ -9,6 +9,8 @@
         <script type="text/javascript">
             var BIE_VARS = { "autocompleteUrl" : "${grailsApplication.config.bie.index.url}/search/auto.jsonp"}
         </script>
+        <script src="https://www.google.com/recaptcha/enterprise.js?render=6LcGaQsuAAAAADXrZBakhHzrd4di1WI9vqK2Zx53&amp;waf=session">
+        </script>
         <g:layoutHead/>
     </head>
     <body>
